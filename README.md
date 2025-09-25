@@ -73,4 +73,9 @@
 - Requires **two-thirds majority** of Federal Parliament 🖊️  
 
 ## 🛡️ 14. Emergency Provisions  
-- President can declare emergency ⚠️ (but Parliament must approve within 1 month)  
+- President can declare emergency ⚠️ (but Parliament must approve within 1 month)
+
+## Ref:
+
+- https://ag.gov.np/files/Constitution-of-Nepal_2072_Eng_www.moljpa.gov_.npDate-72_11_16.pdf
+- 
